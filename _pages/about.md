@@ -14,6 +14,10 @@ I am a Lecturer at <a href="https://www.ynnu.edu.cn/">Yunnan Normal University</
 <h1 id="news" style="margin-bottom: 10px;"><a href="#news" style="text-decoration: none; color: inherit;">🔔 News</a></h1>
 <div style="height: 380px; overflow-y: auto; border: 1px solid #ddd; padding: 10px; border-radius: 5px; font-size: 0.8em;">
 <ul style="list-style: none; padding-left: 0; margin: 0;">
+<li><strong>2026.12</strong>: <a href="https://doi.org/10.1109/TGRS.2026.3763564">ROSE-SAM3</a> appeared in <strong>IEEE TGRS</strong>. Congratulations to Yanghui Song!</li>
+<li><strong>2026.12</strong>: <a href="https://doi.org/10.1109/TGRS.2026.3760525">Prompted Progressive Rectification for Misaligned RGB–Infrared Object Detection</a> appeared in <strong>IEEE TGRS</strong>.</li>
+<li><strong>2026.10</strong>: <a href="https://doi.org/10.1109/LGRS.2026.3745178">C2I-DINO</a> appeared in <strong>IEEE GRSL</strong>. Congratulations to Linghong Cai!</li>
+<li><strong>2026.10</strong>: <a href="https://doi.org/10.1109/LGRS.2026.3742446">Leveraging Pretrained Natural Image Priors for Parameter-Efficient Remote Sensing Superresolution</a> appeared in <strong>IEEE GRSL</strong>.</li>
 <li><strong>2026.08</strong>: Received an <strong>NSFC Young Scientists Fund (C) grant</strong>.</li>
 <li><strong>2026.07</strong>: One paper was accepted by <strong>ACM MM 2026</strong>. Congratulations to Haojie Zhang!</li>
 <li><strong>2026.07</strong>: One paper was accepted by <strong>IEEE GRSL</strong>. Congratulations to Yanghui Song!</li>
@@ -99,11 +103,11 @@ h1[id] { scroll-margin-top: 80px; }
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ACM MM 2026 Oral</div><img src='images/papers/muss.png' alt="MuSS" width="100%" loading="lazy"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ACM MM 2026</div><img src='images/papers/muss.png' alt="MuSS" width="100%" loading="lazy"></div></div>
 <div class='paper-box-text'>
 <div class="paper-title">MuSS: A Large-Scale Dataset and Cinematic Narrative Benchmark for Multi-Shot Subject-to-Video Generation</div>
 <div class="paper-authors">Haojie Zhang, Di Wu, Bingyan Liu, Linjie Zhong, Yuancheng Wei, Xingsong Ye, <b>Nanqing Liu*</b>, Yaling Liang</div>
-<div class="paper-venue">ACM International Conference on Multimedia (<b>ACM MM</b>), 2026 (Oral)</div>
+<div class="paper-venue">ACM International Conference on Multimedia (<b>ACM MM</b>), 2026</div>
 <div><a href="https://arxiv.org/abs/2604.23789" class="btn-link btn-paper">Paper</a> <a href="https://github.com/zhang-haojie/MuSS" class="btn-link btn-code">Code</a> <a href="files/bibtex/muss2026.bib" class="btn-link btn-bib">Bibtex</a></div>
 </div>
 </div>
