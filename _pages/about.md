@@ -81,6 +81,24 @@ h1[id] { scroll-margin-top: 80px; }
 <h1 id="recent-publications" style="margin-bottom: 0;"><a href="#recent-publications" style="text-decoration: none; color: inherit;">🔬 Recent Publications</a></h1>
 <p style="font-size: 0.85em; color: #888; margin-top: 0; margin-bottom: 0px;">* denotes corresponding author</p>
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">TGRS 2026</div><img src='images/papers/rose-sam3-method.png' alt="ROSE-SAM3 method overview" width="100%" loading="lazy"></div></div>
+<div class='paper-box-text'>
+<div class="paper-title">ROSE-SAM3: Response-Oriented Prompt Selection for Open-Vocabulary Remote Sensing Segmentation</div>
+<div class="paper-authors">Yanghui Song, Chengfu Yang, Yongpeng Wen, Zhanxuan Hu, Wei Lu, Qi Ming, <b>Nanqing Liu*</b>, Heng-Chao Li</div>
+<div class="paper-venue">IEEE Transactions on Geoscience and Remote Sensing (<b>TGRS</b>), 2026</div>
+<div><a href="https://doi.org/10.1109/TGRS.2026.3763564" class="btn-link btn-paper">Paper</a> <a href="https://github.com/YanghuiSong/ROSE-SAM3" class="btn-link btn-code">Code</a> <a href="files/bibtex/rosesam32026.bib" class="btn-link btn-bib">Bibtex</a></div>
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">GRSL 2026</div><img src='images/papers/c2i-dino-method.png' alt="C2I-DINO framework overview" width="100%" loading="lazy"></div></div>
+<div class='paper-box-text'>
+<div class="paper-title">C2I-DINO: Category-to-Instance Discrimination for Remote Sensing Visual Grounding</div>
+<div class="paper-authors">Linghong Cai, Yongpeng Wen, Yanghui Song, Wanghao Sun, Yaming Zhang, <b>Nanqing Liu</b></div>
+<div class="paper-venue">IEEE Geoscience and Remote Sensing Letters (<b>GRSL</b>), 2026</div>
+<div><a href="https://doi.org/10.1109/LGRS.2026.3745178" class="btn-link btn-paper">Paper</a> <a href="https://github.com/YongpengWen/C2I-DINO" class="btn-link btn-code">Code</a> <a href="files/bibtex/c2idino2026.bib" class="btn-link btn-bib">Bibtex</a></div>
+</div>
+</div>
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ACM MM 2026 Oral</div><img src='images/papers/muss.png' alt="MuSS" width="100%" loading="lazy"></div></div>
 <div class='paper-box-text'>
 <div class="paper-title">MuSS: A Large-Scale Dataset and Cinematic Narrative Benchmark for Multi-Shot Subject-to-Video Generation</div>
